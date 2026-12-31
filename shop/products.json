@@ -1,0 +1,352 @@
+[
+ {
+  "slug": "golden-twist",
+  "name": "Golden Twist Hoops",
+  "category": "Jewellery",
+  "price": 1850,
+  "style": "contemporary",
+  "tone": "gold",
+  "flag": "new",
+  "description": "Golden Twist Hoops, a considered piece from our jewellery collection, made to be worn often and kept for years."
+ },
+ {
+  "slug": "halo-knot",
+  "name": "Halo Knot Earrings",
+  "category": "Jewellery",
+  "price": 1650,
+  "style": "minimal",
+  "tone": "gold",
+  "flag": "best",
+  "description": "Halo Knot Earrings, a considered piece from our jewellery collection, made to be worn often and kept for years."
+ },
+ {
+  "slug": "emerald-jhumka",
+  "name": "Emerald Cluster Earrings",
+  "category": "Jewellery",
+  "price": 2950,
+  "style": "elegant",
+  "tone": "gold",
+  "flag": "best",
+  "description": "Emerald Cluster Earrings, a considered piece from our jewellery collection, made to be worn often and kept for years."
+ },
+ {
+  "slug": "noor-onyx",
+  "name": "Noor Onyx Necklace Set",
+  "category": "Jewellery",
+  "price": 7800,
+  "style": "bold",
+  "tone": "black",
+  "flag": "new",
+  "description": "Noor Onyx Necklace Set, a considered piece from our jewellery collection, made to be worn often and kept for years."
+ },
+ {
+  "slug": "zarmina-set",
+  "name": "Zarmina Emerald Necklace Set",
+  "category": "Jewellery",
+  "price": 8500,
+  "style": "elegant",
+  "tone": "gold",
+  "flag": "",
+  "description": "Zarmina Emerald Necklace Set, a considered piece from our jewellery collection, made to be worn often and kept for years."
+ },
+ {
+  "slug": "daisy-bangle",
+  "name": "Daisy Enamel Bangle",
+  "category": "Jewellery",
+  "price": 2200,
+  "style": "contemporary",
+  "tone": "gold",
+  "flag": "new",
+  "description": "Daisy Enamel Bangle, a considered piece from our jewellery collection, made to be worn often and kept for years."
+ },
+ {
+  "slug": "rose-lattice",
+  "name": "Rose Lattice Bangle",
+  "category": "Jewellery",
+  "price": 1750,
+  "style": "minimal",
+  "tone": "gold",
+  "flag": "",
+  "description": "Rose Lattice Bangle, a considered piece from our jewellery collection, made to be worn often and kept for years."
+ },
+ {
+  "slug": "polka-bow",
+  "name": "Polka Bow Mini Bag",
+  "category": "Handbags",
+  "price": 4800,
+  "style": "contemporary",
+  "tone": "mauve",
+  "flag": "new",
+  "description": "Polka Bow Mini Bag, a considered piece from our handbags collection, made to be worn often and kept for years."
+ },
+ {
+  "slug": "cherry-bow",
+  "name": "Cherry Ribbon Top-Handle Bag",
+  "category": "Handbags",
+  "price": 5200,
+  "style": "bold",
+  "tone": "plum",
+  "flag": "best",
+  "description": "Cherry Ribbon Top-Handle Bag, a considered piece from our handbags collection, made to be worn often and kept for years."
+ },
+ {
+  "slug": "rosewood-bow",
+  "name": "Rosewood Grand Bow Bag",
+  "category": "Handbags",
+  "price": 5500,
+  "style": "bold",
+  "tone": "plum",
+  "flag": "new",
+  "description": "Rosewood Grand Bow Bag, a considered piece from our handbags collection, made to be worn often and kept for years."
+ },
+ {
+  "slug": "meadow-tote",
+  "name": "Meadow Embroidered Tote",
+  "category": "Handbags",
+  "price": 5900,
+  "style": "bold",
+  "tone": "pearl",
+  "flag": "best",
+  "description": "Meadow Embroidered Tote, a considered piece from our handbags collection, made to be worn often and kept for years."
+ },
+ {
+  "slug": "cocoa-chain",
+  "name": "Cocoa Chain Shoulder Bag",
+  "category": "Handbags",
+  "price": 5400,
+  "style": "elegant",
+  "tone": "black",
+  "flag": "",
+  "description": "Cocoa Chain Shoulder Bag, a considered piece from our handbags collection, made to be worn often and kept for years."
+ },
+ {
+  "slug": "blush-petal",
+  "name": "Blush Petal Mini Bag",
+  "category": "Handbags",
+  "price": 3900,
+  "style": "minimal",
+  "tone": "mauve",
+  "flag": "best",
+  "description": "Blush Petal Mini Bag, a considered piece from our handbags collection, made to be worn often and kept for years."
+ },
+ {
+  "slug": "crescent-pleat",
+  "name": "Crescent Pleated Shoulder Bag",
+  "category": "Handbags",
+  "price": 4500,
+  "style": "contemporary",
+  "tone": "gold",
+  "flag": "new",
+  "description": "Crescent Pleated Shoulder Bag, a considered piece from our handbags collection, made to be worn often and kept for years."
+ },
+ {
+  "slug": "lilac-origami",
+  "name": "Lilac Origami Satchel",
+  "category": "Handbags",
+  "price": 4900,
+  "style": "elegant",
+  "tone": "mauve",
+  "flag": "",
+  "description": "Lilac Origami Satchel, a considered piece from our handbags collection, made to be worn often and kept for years."
+ },
+ {
+  "slug": "falsa-saddle",
+  "name": "Falsa Saddle Crossbody",
+  "category": "Handbags",
+  "price": 4200,
+  "style": "minimal",
+  "tone": "plum",
+  "flag": "best",
+  "description": "Falsa Saddle Crossbody, a considered piece from our handbags collection, made to be worn often and kept for years."
+ },
+ {
+  "slug": "linen-tote",
+  "name": "Linen Everyday Tote",
+  "category": "Handbags",
+  "price": 3800,
+  "style": "minimal",
+  "tone": "pearl",
+  "flag": "",
+  "description": "Linen Everyday Tote, a considered piece from our handbags collection, made to be worn often and kept for years."
+ },
+ {
+  "slug": "raffia-ribbon",
+  "name": "Raffia Ribbon Handbag",
+  "category": "Handbags",
+  "price": 4700,
+  "style": "elegant",
+  "tone": "gold",
+  "flag": "new",
+  "description": "Raffia Ribbon Handbag, a considered piece from our handbags collection, made to be worn often and kept for years."
+ },
+ {
+  "slug": "ivory-moon",
+  "name": "Ivory Moon Shoulder Bag",
+  "category": "Handbags",
+  "price": 3500,
+  "style": "minimal",
+  "tone": "pearl",
+  "flag": "best",
+  "description": "Ivory Moon Shoulder Bag, a considered piece from our handbags collection, made to be worn often and kept for years."
+ },
+ {
+  "slug": "rosette-bangle",
+  "name": "Rosette Cable Bangle Watch",
+  "category": "Watches",
+  "price": 6500,
+  "style": "elegant",
+  "tone": "gold",
+  "flag": "new",
+  "description": "Rosette Cable Bangle Watch, a considered piece from our watches collection, made to be worn often and kept for years."
+ },
+ {
+  "slug": "blush-leather",
+  "name": "Blush Leather Watch",
+  "category": "Watches",
+  "price": 7500,
+  "style": "minimal",
+  "tone": "mauve",
+  "flag": "best",
+  "description": "Blush Leather Watch, a considered piece from our watches collection, made to be worn often and kept for years."
+ },
+ {
+  "slug": "argent-set",
+  "name": "Argent Watch and Bracelet Set",
+  "category": "Watches",
+  "price": 8900,
+  "style": "elegant",
+  "tone": "pearl",
+  "flag": "new",
+  "description": "Argent Watch and Bracelet Set, a considered piece from our watches collection, made to be worn often and kept for years."
+ },
+ {
+  "slug": "regent-gold",
+  "name": "Regent Gold Roman Watch",
+  "category": "Watches",
+  "price": 12500,
+  "style": "bold",
+  "tone": "gold",
+  "flag": "best",
+  "description": "Regent Gold Roman Watch, a considered piece from our watches collection, made to be worn often and kept for years."
+ },
+ {
+  "slug": "marbre-mesh",
+  "name": "Marbre Rose Mesh Watch",
+  "category": "Watches",
+  "price": 9800,
+  "style": "minimal",
+  "tone": "gold",
+  "flag": "new",
+  "description": "Marbre Rose Mesh Watch, a considered piece from our watches collection, made to be worn often and kept for years."
+ },
+ {
+  "slug": "noble-two-tone",
+  "name": "Noble Two-Tone Watch",
+  "category": "Watches",
+  "price": 14500,
+  "style": "bold",
+  "tone": "black",
+  "flag": "new",
+  "description": "Noble Two-Tone Watch, a considered piece from our watches collection, made to be worn often and kept for years."
+ },
+ {
+  "slug": "havana-brow",
+  "name": "Havana Brow-Bar Sunglasses",
+  "category": "Sunglasses",
+  "price": 4800,
+  "style": "contemporary",
+  "tone": "black",
+  "flag": "new",
+  "description": "Havana Brow-Bar Sunglasses, a considered piece from our sunglasses collection, made to be worn often and kept for years."
+ },
+ {
+  "slug": "marine-bridge",
+  "name": "Marine Double-Bridge Sunglasses",
+  "category": "Sunglasses",
+  "price": 4500,
+  "style": "bold",
+  "tone": "black",
+  "flag": "",
+  "description": "Marine Double-Bridge Sunglasses, a considered piece from our sunglasses collection, made to be worn often and kept for years."
+ },
+ {
+  "slug": "caramel-cat-eye",
+  "name": "Caramel Square Cat-Eye",
+  "category": "Sunglasses",
+  "price": 3900,
+  "style": "contemporary",
+  "tone": "mauve",
+  "flag": "new",
+  "description": "Caramel Square Cat-Eye, a considered piece from our sunglasses collection, made to be worn often and kept for years."
+ },
+ {
+  "slug": "soiree-butterfly",
+  "name": "Soirée Butterfly Sunglasses",
+  "category": "Sunglasses",
+  "price": 5200,
+  "style": "elegant",
+  "tone": "black",
+  "flag": "best",
+  "description": "Soirée Butterfly Sunglasses, a considered piece from our sunglasses collection, made to be worn often and kept for years."
+ },
+ {
+  "slug": "onyx-slim",
+  "name": "Onyx Slim Rectangle Sunglasses",
+  "category": "Sunglasses",
+  "price": 3200,
+  "style": "minimal",
+  "tone": "black",
+  "flag": "",
+  "description": "Onyx Slim Rectangle Sunglasses, a considered piece from our sunglasses collection, made to be worn often and kept for years."
+ },
+ {
+  "slug": "azure-navigator",
+  "name": "Azure Gold Navigator",
+  "category": "Sunglasses",
+  "price": 5500,
+  "style": "contemporary",
+  "tone": "gold",
+  "flag": "",
+  "description": "Azure Gold Navigator, a considered piece from our sunglasses collection, made to be worn often and kept for years."
+ },
+ {
+  "slug": "midnight-hexagon",
+  "name": "Midnight Hexagon Sunglasses",
+  "category": "Sunglasses",
+  "price": 4900,
+  "style": "bold",
+  "tone": "black",
+  "flag": "new",
+  "description": "Midnight Hexagon Sunglasses, a considered piece from our sunglasses collection, made to be worn often and kept for years."
+ },
+ {
+  "slug": "amber-square",
+  "name": "Amber Classic Square Sunglasses",
+  "category": "Sunglasses",
+  "price": 3800,
+  "style": "minimal",
+  "tone": "black",
+  "flag": "",
+  "description": "Amber Classic Square Sunglasses, a considered piece from our sunglasses collection, made to be worn often and kept for years."
+ },
+ {
+  "slug": "lilac-hexagon",
+  "name": "Lilac Gradient Hexagon Sunglasses",
+  "category": "Sunglasses",
+  "price": 4900,
+  "style": "elegant",
+  "tone": "mauve",
+  "flag": "best",
+  "description": "Lilac Gradient Hexagon Sunglasses, a considered piece from our sunglasses collection, made to be worn often and kept for years."
+ },
+ {
+  "slug": "bronze-octagon",
+  "name": "Bronze Octagon Rimless Sunglasses",
+  "category": "Sunglasses",
+  "price": 5800,
+  "style": "bold",
+  "tone": "gold",
+  "flag": "",
+  "description": "Bronze Octagon Rimless Sunglasses, a considered piece from our sunglasses collection, made to be worn often and kept for years."
+ }
+]
